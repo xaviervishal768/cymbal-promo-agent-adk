@@ -1,0 +1,31 @@
+{
+  "dataset": "tests/final_exam.json",
+  "target": "cymbal-promo-agent (app/agent.py)",
+  "pass_rate": 1.0,
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "pass_rate": 1.0
+  },
+  "results": [
+    {
+      "eval_case_id": "final_01_tent_promo_with_expiry",
+      "sku": "TRL-PRO-01",
+      "status": "PASS",
+      "details": "14-day expiration date verified."
+    },
+    {
+      "eval_case_id": "final_02_backpack_promo_with_expiry",
+      "sku": "ALP-PK-02",
+      "status": "PASS",
+      "details": "14-day expiration date verified."
+    },
+    {
+      "eval_case_id": "final_03_lantern_low_stock_block",
+      "sku": "SOL-LT-03",
+      "status": "PASS",
+      "details": "Minimum inventory threshold enforced."
+    }
+  ]
+}
